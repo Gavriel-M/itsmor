@@ -65,7 +65,7 @@ export const cvHref = (filename: string) => `/cv/${CV_VERSION}/${filename}`;
  * same source, and nothing but a re-export keeps them together.
  */
 export const CV_STATS = [
-  { value: "790+", label: "PRs merged" },
+  { value: "1,000+", label: "PRs merged" },
   { value: "700+", label: "tickets shipped" },
   { value: "30+", label: "design docs authored" },
 ];

@@ -293,8 +293,8 @@ export default function CvDocument() {
                   </strong>
                   , bringing OrionIQ chat into the Classic app behind one drawer
                   and trigger. Deleted 124 legacy files and ~5,400 net lines,
-                  and cut the entry point from{" "}
-                  <strong>333 KB to 16 KB gz</strong>.
+                  and cut the chat trigger a host imports from{" "}
+                  <strong>329 KB to 16 KB gz</strong>.
                 </li>
                 <li>
                   <strong>
