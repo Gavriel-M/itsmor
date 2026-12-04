@@ -272,8 +272,7 @@ export default function CvDocument() {
                   three-phase plan, then delivered the workspace infrastructure,
                   the Explore integration, the AI investigation pipeline,
                   security rules, event management, threat feeds and lookups and
-                  the dashboard migration, with three teammates on the parallel
-                  phases. Released to all users in May 2026.
+                  the dashboard migration. Released to all users in May 2026.
                 </li>
                 <li>
                   <strong>On OrionIQ</strong>, spun out as its own product,
