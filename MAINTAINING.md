@@ -140,7 +140,7 @@ Currently live, all correct today, none re-checked:
 - `CvDownloads`' three file sizes and the page count.
 - The CV stats strip.
 
-**Where possible, prefer a form that cannot rot.** A floor (`790+`) cannot go stale in the
+**Where possible, prefer a form that cannot rot.** A floor (`1,000+`) cannot go stale in the
 direction a PR count moves; an exact figure can, every day. And exactness that a reader
 cannot verify buys nothing — nobody checks 793 against 795.
 
@@ -291,7 +291,7 @@ Recorded so nobody re-derives them.
 
 Both are done, recorded because the reasoning is not visible in the diff.
 
-**The CV stats are floors.** `790+ PRs merged`, `700+ tickets shipped`, `30+ design docs
+**The CV stats are floors.** `1,000+ PRs merged`, `700+ tickets shipped`, `30+ design docs
 authored`. The exact figures were two behind within a day of shipping and a reader cannot
 verify the digit anyway, so the precision was false. It landed on the page and in all three
 PDFs in the same commit, which was the condition — the page was a copy of the PDFs' source,
