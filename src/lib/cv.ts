@@ -16,7 +16,7 @@
  */
 
 /** Bumped on every re-export: deploy.sh caches non-HTML for a year. */
-export const CV_VERSION = "2026-10-29";
+export const CV_VERSION = "2026-12-04";
 
 export const CV_PUBLIC_DIR = `public/cv/${CV_VERSION}`;
 
@@ -43,14 +43,14 @@ export const CV_ALTERNATES: (CvFile & { what: string })[] = [
     what: "With photo",
     hasPhoto: true,
     pages: 2,
-    size: "200 KB",
+    size: "201 KB",
   },
   {
     filename: "Gavriel-Mor-Full-Stack-Engineer-CV-Plain.pdf",
     what: "Single column",
     hasPhoto: false,
     pages: 3,
-    size: "184 KB",
+    size: "185 KB",
   },
 ];
 
