@@ -138,7 +138,7 @@ Currently live, all correct today, none re-checked:
   (derived from the `lg` breakpoint and the column span). Change the font, the type scale or
   the span and labels start crossing the sidebar rule.
 - `CvDownloads`' three file sizes and the page count.
-- The CV stats strip.
+- The CV's closing line, which carries the PR floor.
 
 **Where possible, prefer a form that cannot rot.** A floor (`1,000+`) cannot go stale in the
 direction a PR count moves; an exact figure can, every day. And exactness that a reader
@@ -234,13 +234,13 @@ composited pixels, not derived from the tokens.
 3. **A callout treatment for the body copy on `/about`** — the third item of roadmap step 3.
    The other two are done. This one is a design decision rather than a defect, and it was
    left out of the brief that commissioned the rest, so it is unstarted.
-4. **The `/cv` page and the PDFs are still two copies for everything but the stats.** The
-   page markup was ported from the same source the PDFs export from, and nothing keeps them
-   together except re-porting. Narrower than it was: the stats strip and the photograph now
-   come from one declaration each — `CV_STATS` in `src/lib/cv.ts`, and
-   `src/assets/cv-photo.jpg`, which is the byte-exact image embedded in the photographed PDF
-   (same sha256). Everything else — the prose, the role list, the dates — is still a copy
-   that an upstream edit silently leaves behind. `pnpm cv:check` cannot see this; it checks
+4. **The `/cv` page and the PDFs are still two copies for everything but the photograph.**
+   The page markup was ported from the same source the PDFs export from, and nothing keeps
+   them together except re-porting. The photograph is the one shared declaration:
+   `src/assets/cv-photo.jpg` is the byte-exact image embedded in the photographed PDF (same
+   sha256). Everything else — the prose, the stack, the dates, the closing figures — is a
+   copy that an upstream edit silently leaves behind. The stats strip that `CV_STATS` used
+   to declare is gone from the CV; its figures now sit in the closing line as prose. `pnpm cv:check` cannot see this; it checks
    the files, not the words.
 5. **~~`CvDownloads`' hardcoded file sizes and page count~~** — solved. They are declared in
    `src/lib/cv.ts` and asserted against the files by `pnpm cv:check`, which also fails on a
@@ -295,7 +295,8 @@ Both are done, recorded because the reasoning is not visible in the diff.
 authored`. The exact figures were two behind within a day of shipping and a reader cannot
 verify the digit anyway, so the precision was false. It landed on the page and in all three
 PDFs in the same commit, which was the condition — the page was a copy of the PDFs' source,
-and changing one alone was the drift in finding 4. The strings now live once, in `CV_STATS`.
+and changing one alone was the drift in finding 4. The strip has since been retired: the
+current CV states the floors once, in prose, in its closing line.
 
 **The CV photo's date-stamp is cleaned at source.** The asset carried a camera date-stamp
 bottom-left and a small glyph bottom-right, illegible at the 104 px display size and present

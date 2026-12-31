@@ -1,5 +1,4 @@
 import photo from "@/assets/cv-photo.jpg";
-import { CV_STATS } from "@/lib/cv";
 import styles from "./cv.module.css";
 
 /**
@@ -37,9 +36,9 @@ export default function CvDocument() {
               Gavriel Mor<span className="stop">.</span>
             </h2>
             <p className="tagline">
-              AI Products · Design Systems · Performance
+              Senior Full-Stack Engineer · AI Products · Frontend Architecture ·
+              Design Systems
             </p>
-            <p className="role">Full-Stack Software Engineer</p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -49,13 +48,6 @@ export default function CvDocument() {
             height={photo.height}
             alt="Gavriel Mor"
           />
-        </div>
-        <div className="stats">
-          {CV_STATS.map((stat) => (
-            <span className="s" key={stat.label}>
-              <b>{stat.value}</b> {stat.label}
-            </span>
-          ))}
         </div>
       </header>
 
@@ -111,52 +103,20 @@ export default function CvDocument() {
 
           <section className="stack">
             <p className="label">Stack</p>
-            <div className="grp">
-              <span className="h">Core</span>
-              <span className="v">
-                TypeScript, JavaScript, Node.js, HTML5, CSS and SASS
-              </span>
-            </div>
-            <div className="grp">
-              <span className="h">AI &amp; Backend</span>
-              <span className="v">
-                LLM integration (AWS Bedrock), Node.js microservices and BFF,
-                RBAC (AWS Verified Permissions), usage metering and billing,
-                Prisma/SQL, OpenSearch
-              </span>
-            </div>
-            <div className="grp">
-              <span className="h">React &amp; Frontend</span>
-              <span className="v">
-                React, TanStack Query and Router, Emotion, @xstyled, Storybook,
-                Zod
-              </span>
-            </div>
-            <div className="grp">
-              <span className="h">Architecture</span>
-              <span className="v">
-                Design systems, performance (Web Workers, OPFS), real-time
-                streaming UIs (SSE), micro-frontends, monorepos
-              </span>
-            </div>
-            <div className="grp">
-              <span className="h">Data Viz</span>
-              <span className="v">
-                Highcharts, Perses, Monaco (PromQL and Lucene), virtualized
-                tables
-              </span>
-            </div>
-            <div className="grp">
-              <span className="h">Testing &amp; CI/CD</span>
-              <span className="v">
-                Jest, RTL, Playwright, Puppeteer, Docker, GitHub Actions, Nx,
-                ArgoCD
-              </span>
-            </div>
+            {STACK.map(([h, v]) => (
+              <div className="grp" key={h}>
+                <span className="h">{h}</span>
+                <span className="v">{v}</span>
+              </div>
+            ))}
           </section>
 
           <section>
             <p className="label">Education</p>
+            <div className="edu">
+              <span className="t">Self-directed study</span>
+              <span className="m">2022 – Oct 2023</span>
+            </div>
             <div className="edu">
               <span className="t">Full-Stack Web Development</span>
               <span className="m">HackerU, Tel Aviv · 2021–2022</span>
@@ -166,14 +126,6 @@ export default function CvDocument() {
               <span className="m">
                 Academic College of Tel Aviv-Yaffo · 2020–2021
               </span>
-            </div>
-            <div className="edu">
-              <span className="t">Self-directed study</span>
-              <span className="m">2022 – Oct 2023</span>
-            </div>
-            <div className="edu">
-              <span className="t">Military reserve service</span>
-              <span className="m">Oct 2023 – Jan 2024</span>
             </div>
           </section>
 
@@ -198,15 +150,16 @@ export default function CvDocument() {
           <section>
             <h3 className="sec-title">Profile</h3>
             <p className="summary">
-              Full-stack engineer on an agentic observability product, where I
-              work across its interface, backend and design system. I have
-              shipped LLM features since 2024: agents that investigate an alert,
-              answer a question or check a deployment, plus the chat product and
-              the metering and billing behind them. I led the rebuild of the
-              company&apos;s design system, and led the SIEM platform&apos;s
-              move onto Open360 while acting as team lead. I review more code
-              than I write, and the architecture goes in a design doc before it
-              goes in the editor.
+              Full-stack engineer on AI products: what a person sees while an AI
+              agent works, the context the agent reads, and the services behind
+              both. I came to engineering after a full-stack programme and
+              self-directed study, and Logz.io, an observability company, was my
+              first engineering job, in 2023. There I proposed and led its
+              design system and was acting team lead for a quarter. I am now a
+              senior engineer on OrionIQ, an agent platform that investigates
+              production and acts on it, and I designed how its frontend ships
+              inside Logz.io&apos;s main product. I orchestrate coding agents
+              spec-first, and nothing reaches main without me.
             </p>
           </section>
 
@@ -214,153 +167,210 @@ export default function CvDocument() {
             <h3 className="sec-title">Experience</h3>
             <div className="job-head">
               <span className="co">Logz.io</span>
-              <span className="when">OCT 2023 – PRESENT · MUNICH (REMOTE)</span>
+              <span className="when">Oct 2023 – present</span>
             </div>
-            <div className="prog">
-              <span className="stage">
-                <span className="r">Full-Stack Engineer</span>
-                <span className="d">Jan 2024</span>
-              </span>
-              <span className="sep">→</span>
-              <span className="stage">
-                <span className="r">Acting Team Lead</span>
-                <span className="d">Mar 2026</span>
-              </span>
-              <span className="sep">→</span>
-              <span className="stage cur">
-                <span className="r">OrionIQ</span>
-                <span className="d">Jun 2026</span>
-              </span>
-            </div>
+            <p className="titleline">Full-Stack Web Developer</p>
+            <p className="intro">
+              Logz.io&apos;s observability platform holds customers&apos; logs,
+              metrics and traces, and Cloud SIEM is its security product. Both
+              run in two applications: the original, and a new one replacing it.
+            </p>
 
             <div className="cluster">
-              <p className="label">Leadership &amp; Ownership</p>
-              <ul className="bullets">
-                <li>
-                  <strong>Retained through the 2025–26 reduction</strong> that
-                  merged two teams into one 7-person full-stack unit.
-                </li>
-                <li>
-                  <strong>
-                    Acting lead of the application team, Mar–May 2026, while its
-                    lead was away.
-                  </strong>{" "}
-                  Planned the quarter with KPIs, a capacity model and a risk
-                  register, took part in hiring a senior full-stack developer
-                  and the team&apos;s next lead, and built the intro-interview
-                  framework. Onboarded the new senior full-stack developer and
-                  handed the team over to the incoming lead.
-                </li>
-                <li>
-                  Author{" "}
-                  <strong>two publication-grade demo recaps a month</strong>,
-                  turning a fortnight of cross-repo work into a narrative with
-                  verified before-and-after numbers, and have written 30+ design
-                  docs and PRDs adopted across teams.
-                </li>
-              </ul>
-            </div>
-
-            <div className="cluster">
-              <p className="label">New Products &amp; Platform Migrations</p>
-              <ul className="bullets">
-                <li>
-                  <strong>
-                    Brought the SIEM product onto the Open360 platform
-                  </strong>{" "}
-                  (Apr–May 2026): wrote the epic, the technical design and a
-                  three-phase plan, then delivered the workspace infrastructure,
-                  the Explore integration, the AI investigation pipeline,
-                  security rules, event management, threat feeds and lookups and
-                  the dashboard migration. Released to all users in May 2026.
-                </li>
-                <li>
-                  <strong>On OrionIQ</strong>, spun out as its own product,
-                  where I work across its interface, backend and design system,
-                  whether a run starts from a conversation, an alert, a
-                  dashboard or a deployment, over telemetry that is not always
-                  my employer&apos;s. Extracted the <code>orioniq-chat</code>{" "}
-                  package and shipped an embeddable chat drawer now live in
-                  Open360, and built components for CosmIQ, the design system
-                  that grew out of LUI: the select, the tables and DataTable,
-                  filter menus, a shared drag-resize primitive and the
-                  travelling layer.
-                </li>
-                <li>
-                  <strong>
-                    Replaced the legacy AI agent across two applications
-                  </strong>
-                  , bringing OrionIQ chat into the Classic app behind one drawer
-                  and trigger. Deleted 124 legacy files and ~5,400 net lines,
-                  and cut the trigger a host imports from{" "}
-                  <strong>329 KB to 16 KB gz</strong>.
-                </li>
-                <li>
-                  <strong>
-                    Built the page-context system the agent reads the product
-                    through
-                  </strong>
-                  , replacing a hardcoded Explore-only path with a generic seam
-                  and teaching it five pages. Adding a page went from a sprint
-                  to a day.
-                </li>
-                <li>
-                  <strong>Backend on the Agents Hub</strong>: made the actor a
-                  required argument on every write so a request body cannot
-                  forge it, collapsed{" "}
-                  <strong>50 identity lookups per page to 1</strong>, and
-                  recovered a customer account stuck in permanent AI failure by
-                  making that state self-heal on deploy.
-                </li>
-              </ul>
-            </div>
-
-            <div className="cluster">
-              <p className="label">
-                Frontend Architecture &amp; Design Systems
+              <div className="subhead">
+                <span className="n">OrionIQ</span>
+                <span className="dt">Jun 2026 – present</span>
+              </div>
+              <p className="subblock">
+                OrionIQ inside the Logz.io platform · Oct 2026 – present
               </p>
               <ul className="bullets">
                 <li>
-                  <strong>Saw the design system had drifted</strong>, made the
-                  case for rebuilding it, then led it: LUI, with token-based
-                  theming and an adoption-metrics framework.
+                  <strong>
+                    Led the move of OrionIQ from a separate application into the
+                    platform
+                  </strong>
+                  , with a senior colleague as co-owner. Its pages first ran
+                  there as one package, in late October 2026.
                 </li>
                 <li>
                   <strong>
-                    Migrated the legacy app onto a new TanStack Router and Zod
-                    workspace
+                    Designed and owned its move to runtime delivery:
                   </strong>{" "}
-                  built on LUI, shipping features on the old app the whole time,
-                  then added open-source parity pages (Grafana, OSD, Jaeger) so
-                  no user was stranded in the transition.
+                  the host application loads OrionIQ as hashed chunks from a CDN
+                  under a versioned contract and falls back to the previous
+                  build, then the package. Merged changes reach production in
+                  about 30 minutes, where the old path took about a day just to
+                  reach the host.
                 </li>
                 <li>
-                  <strong>Core contributor to Explore</strong>, the log-search
-                  page: a virtualized table, search and visualizations over very
-                  large result sets, with a non-blocking OPFS and Web Workers
-                  cache that fixed a cross-browser bug blocking render and
-                  multi-tab fetches.
+                  <strong>Tested the fallback before the full rollout:</strong>{" "}
+                  a drill ran 11 cases on staging and repeated 4 in production,
+                  and every forced failure ended in a fallback or a diagnostic
+                  panel.
                 </li>
                 <li>
-                  Merged upstream fixes to <strong>xstyled</strong> (2.3k★), the
-                  style-props library LUI builds on, after hitting an inference
-                  bug while building the design system, plus accessibility and
-                  lifecycle fixes to the open-source tour library OrionIQ
-                  depends on. Published <code>text-cascade</code>, a
-                  per-character React text reveal, to npm.
+                  <strong>
+                    Led the design and build of the platform&apos;s new landing
+                    page:
+                  </strong>{" "}
+                  one field that searches dashboards, alerts, agents and chats
+                  or asks OrionIQ, above a feed of the user&apos;s favourites.
+                </li>
+              </ul>
+              <p className="subblock">Agentic engineering</p>
+              <ul className="bullets">
+                <li>
+                  <strong>
+                    Orchestrated this work as multi-agent programmes:
+                  </strong>{" "}
+                  a manager session that only dispatches, and workers on
+                  parallel tracks that build from my specs. Only I merge to
+                  main.
+                </li>
+                <li>
+                  <strong>Set the verification their changes must pass:</strong>{" "}
+                  fresh-context agent review of each branch, a bundle budget in
+                  CI, and a canary in the host application that gates each
+                  deploy.
+                </li>
+              </ul>
+              <p className="subblock">Jun – Oct 2026</p>
+              <ul className="bullets">
+                <li>
+                  <strong>Led the OrionIQ frontend:</strong> defined the token
+                  and primitive structure of CosmIQ, its design system, with our
+                  designer, whom I mentored into code, and brought each page
+                  onto its components. New backend features came to me for their
+                  interface.
+                </li>
+                <li>
+                  <strong>
+                    Extracted OrionIQ&apos;s chat into a package that a host
+                    application embeds as a side panel.
+                  </strong>{" "}
+                  Publishing the packages unbundled cut the JavaScript a host
+                  imports for the chat&apos;s trigger from 329 KB to 16 KB
+                  gzipped.
+                </li>
+                <li>
+                  <strong>
+                    Built the thinking stream, the live view of an agent&apos;s
+                    run:
+                  </strong>{" "}
+                  steps, nested sub-agents, tool calls and a pinned plan, so a
+                  person can see when a run ended early and understand runs that
+                  last up to 20 minutes.
+                </li>
+                <li>
+                  <strong>
+                    Proposed and built a free trial and a guided activation for
+                    OrionIQ&apos;s marketplace of ready-made agents.
+                  </strong>{" "}
+                  Also built the public API that Logz.io&apos;s MCP server
+                  needed to list them.
                 </li>
               </ul>
             </div>
+
+            <div className="cluster">
+              <div className="subhead">
+                <span className="n">Observability platform and Cloud SIEM</span>
+                <span className="dt">Oct 2023 – May 2026</span>
+              </div>
+              <p className="subblock">As acting team lead · Mar – May 2026</p>
+              <ul className="bullets">
+                <li>
+                  <strong>
+                    Planned the application team&apos;s sprints and owned the
+                    quarter&apos;s KPIs, capacity model and risk register.
+                  </strong>{" "}
+                  Took part in hiring a senior full-stack developer and the
+                  team&apos;s next lead, onboarded both, and handed the team
+                  over.
+                </li>
+                <li>
+                  <strong>
+                    Moved Cloud SIEM into the new application on my own
+                    initiative, outside the quarter&apos;s plan.
+                  </strong>{" "}
+                  Wrote the plan and 16 of its 17 tickets, then built it in 15
+                  reviewed pull requests: a second workspace for its pages,
+                  released to all users in May 2026.
+                </li>
+                <li>
+                  <strong>
+                    Did the context engineering for the Kubernetes and APM
+                    pages:
+                  </strong>{" "}
+                  distilled page data over the AI endpoint&apos;s 1 MB limit.
+                </li>
+              </ul>
+              <p className="subblock">Oct 2023 – Feb 2026</p>
+              <ul className="bullets">
+                <li>
+                  <strong>
+                    Core contributor to Explore, the platform&apos;s log-search
+                    page
+                  </strong>
+                  , where I built the first AI page context in 2024. In 2025
+                  benchmarked OPFS against IndexedDB, then moved the query cache
+                  to a Web Worker on OPFS, which gave Firefox users a persistent
+                  cache and kept it available across tabs.
+                </li>
+                <li>
+                  <strong>
+                    Proposed LUI (Logz UI), the Logz.io design system, and led
+                    its plan and architecture.
+                  </strong>{" "}
+                  Built its foundations and about 20 components, and led the UI
+                  layer of the new application built on it. As the team moved
+                  onto it, its share of the UI-library components in that
+                  application&apos;s code rose from 6% to 62% in six months.
+                  CosmIQ later branched from it.
+                </li>
+              </ul>
+            </div>
+
+            <p className="intro closing">
+              <strong>Since 2023.</strong> 50+ design docs, plans and proposals
+              · 1,200+ pull requests merged, about half of them since June 2026
+            </p>
           </section>
         </main>
       </div>
-
-      <footer>
-        <p>
-          Munich-based · available for senior full-stack and frontend-platform
-          roles
-        </p>
-      </footer>
     </article>
   );
 }
+
+const STACK: [string, string][] = [
+  ["Core", "TypeScript, JavaScript, Node.js, HTML, CSS"],
+  [
+    "Backend",
+    "services and REST APIs, Prisma and SQL, OpenSearch, RBAC (AWS Verified Permissions), Python, some Java and Kotlin",
+  ],
+  [
+    "AI",
+    "LLM integration (AWS Bedrock), agent context and memory, MCP tooling, usage metering",
+  ],
+  [
+    "Frontend",
+    "React, TanStack (Query, Router, Table, Virtual), Emotion, xstyled, Storybook, Zod, Vite",
+  ],
+  [
+    "Architecture",
+    "micro-frontends, runtime loading, CDN delivery, feature-flag rollouts, design systems, monorepos, web performance (Web Workers, OPFS)",
+  ],
+  [
+    "Data and editors",
+    "ECharts, Perses, Highcharts, Monaco (PromQL editor), virtualized tables",
+  ],
+  [
+    "Testing and CI",
+    "Jest, Vitest, React Testing Library, Playwright, Puppeteer, Docker, GitHub Actions",
+  ],
+  [
+    "Agentic engineering",
+    "Claude Code, Cursor, Orca, multi-agent orchestration, context engineering, agent skills, CI gates",
+  ],
+];

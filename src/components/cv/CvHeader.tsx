@@ -29,7 +29,7 @@ export default function CvHeader() {
           CV
         </h1>
         <p className="font-mono text-xs uppercase tracking-[0.14em] text-lapis mt-3.5">
-          Full-Stack Software Engineer
+          Senior Full-Stack Engineer
         </p>
       </div>
 

@@ -249,8 +249,8 @@ a light-token change does not restyle the dark banner.
 ### The CV
 
 `src/lib/cv.ts` is the one declaration of the published set — version segment, filenames,
-sizes, page counts, whether each variant embeds the photograph, and the stats strip. Both CV
-components read it and `pnpm cv:check` asserts it against the files in `public/cv/<version>/`.
+sizes, page counts, and whether each variant embeds the photograph. Both CV components read
+it and `pnpm cv:check` asserts it against the files in `public/cv/<version>/`.
 It is free of bundler-only imports so the check can read it from plain Node, like `routes.ts`.
 
 Two things it exists to stop, both of which otherwise fail silently because every candidate
