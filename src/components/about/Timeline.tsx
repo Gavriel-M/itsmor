@@ -32,13 +32,13 @@ const EVENTS: TimelineEvent[] = [
     emphasis: "primary",
   },
   {
-    label: "EXPLORE · ALERTS · FIRST AI FEATURES",
+    label: "EXPLORE · FIRST AI PAGE CONTEXT",
     year: "2024",
     yPosition: 0.32,
     emphasis: "secondary",
   },
   {
-    label: "DESIGN SYSTEM LEAD",
+    label: "PROPOSED AND LED LUI",
     year: "2025",
     yPosition: 0.22,
     emphasis: "primary",

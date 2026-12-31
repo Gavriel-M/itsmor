@@ -6,8 +6,8 @@ import { EASE_OUT_EXPO } from "@/lib/motion/easing";
 import { usePrefersReducedMotion } from "@/lib/motion/usePrefersReducedMotion";
 
 const POSITIONING =
-  "Full-stack engineer. I build AI products at Logz.io and own the " +
-  "interface end to end.";
+  "Full-stack engineer on AI products. I build what a person sees while an " +
+  "AI agent works, and the services behind it.";
 
 const ROUTES = [
   { label: "Work", href: "/work" },

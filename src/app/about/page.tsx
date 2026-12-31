@@ -42,10 +42,12 @@ export default function AboutPage() {
             className="font-sans text-base md:text-lg leading-relaxed opacity-80 mt-12 max-w-2xl"
           >
             Full-stack engineer at Logz.io since 2023. I work on OrionIQ, an
-            agent platform that investigates production and acts on it, across
-            its interface, backend and design system. Before that I led the
-            rebuild of the company&apos;s design system, and led the SIEM
-            product&apos;s move onto a new platform. Munich-based. EU citizen.
+            agent platform that investigates production and acts on it, and I
+            designed how its frontend ships inside Logz.io&apos;s main product.
+            Before that I proposed and led LUI (Logz UI), the Logz.io design
+            system, and moved Cloud SIEM into Logz.io&apos;s new application
+            while acting as team lead. I orchestrate coding agents spec-first,
+            and nothing reaches main without me. Munich-based. EU citizen.
           </motion.p>
 
           <motion.div
@@ -72,11 +74,11 @@ export default function AboutPage() {
               </h3>
               <ul className="font-sans text-sm md:text-base space-y-2">
                 <li>TypeScript / React / Node.js</li>
-                <li>TanStack Query and Router</li>
-                <li>Emotion / @xstyled</li>
+                <li>TanStack Query, Router and Table</li>
+                <li>Emotion / xstyled / Storybook</li>
                 <li>AWS Bedrock / Prisma / SQL</li>
-                <li>Nx / Storybook / Playwright</li>
-                <li>Web Workers / OPFS / SSE</li>
+                <li>Claude Code / Cursor / MCP</li>
+                <li>Runtime loading / Web Workers / OPFS</li>
               </ul>
             </div>
 
@@ -86,10 +88,10 @@ export default function AboutPage() {
                 Areas of Expertise
               </h3>
               <ul className="font-sans text-sm md:text-base space-y-2">
-                <li>AI Product Engineering</li>
-                <li>Data Visualization</li>
+                <li>AI Products</li>
+                <li>Frontend Architecture</li>
                 <li>Design Systems</li>
-                <li>Performance Engineering</li>
+                <li>Agentic Engineering</li>
               </ul>
             </div>
           </motion.div>

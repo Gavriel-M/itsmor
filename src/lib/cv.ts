@@ -16,7 +16,7 @@
  */
 
 /** Bumped on every re-export: deploy.sh caches non-HTML for a year. */
-export const CV_VERSION = "2026-12-04";
+export const CV_VERSION = "2026-12-31";
 
 export const CV_PUBLIC_DIR = `public/cv/${CV_VERSION}`;
 
@@ -34,7 +34,7 @@ export const CV_PRIMARY: CvFile = {
   filename: "Gavriel-Mor-Full-Stack-Engineer-CV.pdf",
   hasPhoto: false,
   pages: 2,
-  size: "192 KB",
+  size: "177 KB",
 };
 
 export const CV_ALTERNATES: (CvFile & { what: string })[] = [
@@ -43,29 +43,17 @@ export const CV_ALTERNATES: (CvFile & { what: string })[] = [
     what: "With photo",
     hasPhoto: true,
     pages: 2,
-    size: "201 KB",
+    size: "186 KB",
   },
   {
     filename: "Gavriel-Mor-Full-Stack-Engineer-CV-Plain.pdf",
     what: "Single column",
     hasPhoto: false,
-    pages: 3,
-    size: "185 KB",
+    pages: 2,
+    size: "177 KB",
   },
 ];
 
 export const CV_FILES: CvFile[] = [CV_PRIMARY, ...CV_ALTERNATES];
 
 export const cvHref = (filename: string) => `/cv/${CV_VERSION}/${filename}`;
-
-/**
- * The stats strip. Floors rather than exact figures: the precise counts were two
- * behind within a day of shipping and a reader cannot verify the digit anyway.
- * These strings must read identically in the PDFs — the page is a port of the
- * same source, and nothing but a re-export keeps them together.
- */
-export const CV_STATS = [
-  { value: "1,000+", label: "PRs merged" },
-  { value: "700+", label: "tickets shipped" },
-  { value: "30+", label: "design docs authored" },
-];
