@@ -175,7 +175,7 @@ and `deploy.sh` syncs all of `out/`, so a list nothing checks cannot stop anythi
 **Three related traps:**
 
 - **Substring matches.** Searching for `ATS` hits `stats`; searching for `AI product
-engineer` hits `AI Product Engineering`, which is approved copy. Use word boundaries and
+engineer` hit `AI Product Engineering`, which was approved copy at the time. Use word boundaries and
   verify what actually matched before acting on a count.
 - **A green build is not evidence the site changed.** `deploy.sh` must run, and the live URL
   must be checked. Two rounds ended with correct work merged and the old copy still public,
